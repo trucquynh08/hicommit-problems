@@ -14,6 +14,6 @@ int main() {
   else {
     T=A + 4*B + (d-5)*C;
   }
-  
+  printf("%lf",T);
   return 0;
 }
