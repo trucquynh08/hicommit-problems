@@ -1,8 +1,9 @@
 #include <stdio.h>
 
 int main() {
-  double d,T;
-  scanf("%lf %lf",&d,&T);
+  double d;
+  int T;
+  scanf("%lf",&d);
   int A=15000, B=13000, C=11000;
 
   if(d<=1){
@@ -14,6 +15,6 @@ int main() {
   else {
     T=A + 4*B + (d-5)*C;
   }
-  printf("%lf",T);
+  printf("%d",T);
   return 0;
 }
