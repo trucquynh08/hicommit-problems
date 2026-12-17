@@ -3,7 +3,7 @@
 int main() {
   int n, Socuoi=0,S=0;
   scanf("%d",&n);
-  while{
+  while(n>=0){
   Socuoi=n%10;
   S=S+Socuoi;
   }
