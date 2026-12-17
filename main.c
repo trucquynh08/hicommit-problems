@@ -22,7 +22,7 @@ int main() {
   }
   else{
     if(abs>3){
-      printf("FAIL_ATTENDANCE")
+      printf("FAIL_ATTENDANCE");
     }
     if(min<4.0){
       printf("FAIL_SUBJECT");
