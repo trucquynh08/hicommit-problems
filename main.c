@@ -9,9 +9,7 @@ int main() {
         souoc++;
       }
     }
-    if(n%1==0){
-      souoc=souoc+1;
-    }
+    
     if(souoc==2){
       printf("YES");
     }
