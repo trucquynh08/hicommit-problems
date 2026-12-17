@@ -1,11 +1,29 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
+  int n,a, soam=0, soduong=0, so0=0; 
+  scanf("%d\n%d",&n,&n);
 
-    return 0;
+  if(a>0){
+    soduong++;
+  }
+  else if(a<0){
+    soam++;
+  }
+  else{
+    so0++;
+  }
+
+  if(n>0){
+    soduong++;
+  }
+  else if(n<0){
+    soam++;
+  }
+  else{
+    so0++;
+  }
+
+  printf("%d\t%d\t%d",soduong,soam,so0);
+  return 0;
 }
