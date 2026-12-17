@@ -26,12 +26,8 @@ int main() {
     printf("D");
   }
   else{
-    printf("F")
+    printf("F");
   }
-
-
-
-
   
   return 0;
 }
