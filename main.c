@@ -4,7 +4,7 @@ int main() {
   int d, m, y;
   scanf("%d%d%d",&d,&m,&y);
 
-  if(y<0){
+  if(y<=0){
     printf("INVALID");
   }
   else{
