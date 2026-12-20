@@ -6,7 +6,7 @@ int main(){
 	scanf("%d",&n);
 	
 	for(i=1;i<=n;i++){
-		scanf("%d\t",&x);
+		scanf("%d",&x);
 	
 		if(x>0){
 			duong++;
@@ -18,6 +18,6 @@ int main(){
 			khong++;
 		}
 	}
-	printf("%d\t%d\t%d",duong,am,khong);
+	printf("%d %d %d",duong,am,khong);
 	return 0;
 }
