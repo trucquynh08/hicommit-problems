@@ -5,7 +5,7 @@ int main(){
 	
 	for(i=1;i<=m;i++){
 		for(j=1;j<=n;j++){
-			printf("*\n");
+			printf("*");
 		}
         j=1;
         printf("\n");
