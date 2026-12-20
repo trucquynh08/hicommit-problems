@@ -1,11 +1,11 @@
 #include <stdio.h>
 
 int main() {
-  int n,S=0;
+  int n, Socuoi=0,S=0;
   scanf("%d",&n);
-  while(n>=0){
-    n=n%10;
-    S++;
+  while(n>0){
+    Socuoi=n%10;
+    S=S+Socuoi;
     n=n/10;
   }
   printf("%d",S);
