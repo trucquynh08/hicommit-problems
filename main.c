@@ -8,6 +8,7 @@ int main(){
 			printf("*\n");
 		}
         j=1;
+        printf("\n")
 	}
 	
 	return 0;
