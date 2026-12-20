@@ -7,8 +7,7 @@ int main(){
 	
 	for(i=1;i<=n;i++){
 		scanf("%d\t",&x);
-	}
-	for(i=1;i<=n;i++){
+	
 		if(x>0){
 			duong++;
 		}
