@@ -10,18 +10,28 @@ int main(){
 			b=x; 
 			x=a%b; 
 		}
+        printf("%d",b);
 	} 
-    else{
+    else if(b>a){
       x=b%a;
       while(x!=0){
         b=a;
         a=x;
         x=b%a;
       }
+      printf("%d",a);
+    }
+    else{
+      if(a==0){
+        printf("%d",b);
+      }
+      if(b==0){
+        printf("%d",a);
+      }
     }
 
   
-	printf("%d",b); 
+	
 	
 	return 0; 
 } 
