@@ -4,9 +4,9 @@ int main(){
 	scanf("%d%d",&a,&b);
 
     while(b!=0){
+      x=a%b;
       a=b;
       b=x;
-      x=a%b;
     }
     printf("%d",a);
 	return 0; 
