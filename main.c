@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void nhap(int a, int b);
+int nhap(int a, int b);
 void xuat(int a, int b);
 int subtract(int a, int b);
 
@@ -15,7 +15,7 @@ int main(){
 }
 
 
-void nhap(int a, int b){
+int nhap(int a, int b){
 	scanf("%d", &a);
 	scanf("%d", &b);
 }
