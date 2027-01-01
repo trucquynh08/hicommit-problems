@@ -8,17 +8,13 @@ int subtract(int a, int b);
 int main(){
 	int a, b;
 	int S;
-	
+	scanf("%d %d",&a,&b);
 	printf("%d", subtract);
 	
 	return 0;
 }
 
 
-int nhap(int a, int b){
-	scanf("%d", &a);
-	scanf("%d", &b);
-}
 
 void xuat(int a, int b){
 	printf("%d", a);
