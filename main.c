@@ -3,7 +3,7 @@
 int degitSum(int n);
 
 int main(){
-	int a,b;
+	int a,b,n;
 	int S=0, soCuoi;
 	scanf("%d %d",&a,&b);
 	
