@@ -19,6 +19,7 @@ void xuat(int S){
 }
 
 int subtract(int a, int b){
+    int a, int b;
 	int S; 
 	S = a - b;
 	return S;
