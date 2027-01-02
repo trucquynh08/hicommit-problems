@@ -13,7 +13,6 @@ int main(){
 } 
 
 int digitSum(int n){
-	int n;
 	int S=0;
 	int soCuoi;
 	while(n>0){
