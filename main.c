@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-void nhap(int a, int b);
-void xuat(int a, int b);
+
+void xuat(int S);
 int subtract(int a, int b);
 
 
